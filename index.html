@@ -285,6 +285,11 @@
             height: 240px;
         }
 
+        .shot img[src$=".svg"] {
+            object-fit: contain;
+            background: #f4f6fa;
+        }
+
         .shot figcaption {
             padding: 0.5rem 0.7rem;
             font-size: 0.78rem;
@@ -493,6 +498,57 @@
         <!-- КЕЙС 2 -->
         <article class="card">
             <div class="card-header">
+                <span class="role-tag">Бизнес-аналитик / Разработчик автоматизации</span>
+                <span class="meta-tag">СибУПК • Аналитика практики • Продакшен</span>
+            </div>
+            <h2>Аналитика заявок на практику: 200 заявок за 1 секунду</h2>
+
+            <div class="block-label">Бизнес-проблема (AS-IS)</div>
+            <p>
+                Чтобы понять, кто подал заявку, кто не подал и в какие организации распределились студенты,
+                сотрудник вручную сверял выгрузку заявок со списком групп из 1С. Обработка потока из 200 заявок занимала 3–5 часов.
+            </p>
+
+            <div class="block-label">Что сделано</div>
+            <ul>
+                <li>Добавил в сервис отдельный сценарий: загрузка подготовленного списка студентов из 1С и выгрузки заявок в формате <code>.xls/.xlsx</code>.</li>
+                <li>Автоматизировал сопоставление по ФИО, сверку фактической группы с 1С и поиск студентов, не подавших заявку.</li>
+                <li>Собрал аналитику по каждой группе: число и процент подавших и не подавших заявки.</li>
+                <li>Сгруппировал места практики по организациям и их подразделениям; добавил подсветку неверно выбранной группы.</li>
+                <li>Предусмотрел выгрузку аналитического отчёта в Excel и сохранение в PDF.</li>
+            </ul>
+
+            <div class="result-box">
+                <strong>Результат (TO-BE):</strong>
+                аналитика по потоку из 200 заявок формируется примерно за 1 секунду после подготовки двух исходных выгрузок из 1С и сервиса заявок — вместо 3–5 часов ручной сверки.
+            </div>
+
+            <div class="gallery">
+                <figure class="shot wide">
+                    <img src="images/applications-summary.svg" alt="Демонстрационный экран аналитического отчёта: сводные показатели и статистика по группам" loading="lazy">
+                    <figcaption>Сводка по потоку и процент заявок по группам · демонстрационные данные</figcaption>
+                </figure>
+                <figure class="shot wide">
+                    <img src="images/applications-details.svg" alt="Демонстрационный экран отчёта с распределением по организациям и проверкой выбранных групп" loading="lazy">
+                    <figcaption>Организации, подразделения и контроль ошибок · демонстрационные данные</figcaption>
+                </figure>
+            </div>
+
+            <div class="card-footer">
+                <div class="stack">
+                    <span class="tech">Python</span>
+                    <span class="tech">FastAPI</span>
+                    <span class="tech">pandas</span>
+                    <span class="tech">Excel</span>
+                    <span class="tech">HTML/CSS</span>
+                </div>
+                <a class="repo-link" href="https://github.com/DaniilTropin11/practice-order-generator" target="_blank" rel="noopener">GitHub: открыть репозиторий →</a>
+            </div>
+        </article>
+
+        <!-- КЕЙС 3 -->
+        <article class="card">
+            <div class="card-header">
                 <span class="role-tag">IT-координатор / Руководитель внедрения</span>
                 <span class="meta-tag">СибУПК • Команда 4 сотрудника • Продакшен</span>
             </div>
@@ -534,7 +590,7 @@
             </div>
         </article>
 
-        <!-- КЕЙС 3 -->
+        <!-- КЕЙС 4 -->
         <article class="card">
             <div class="card-header">
                 <span class="role-tag">Бизнес-аналитик / Архитектор MVP</span>
@@ -584,11 +640,11 @@
                     <span class="tech">Entity Framework Core</span>
                     <span class="tech">MS SQL Server</span>
                 </div>
-                <a href="https://github.com/DaniilTropin11/IB-Company" target="_blank" rel="noopener" class="repo-link">GitHub: репозиторий MVP →</a>
+                <a href="https://github.com/DaniilTropin11/IB-Company" target="_blank" rel="noopener" class="repo-link">GitHub: открыть репозиторий →</a>
             </div>
         </article>
 
-        <!-- КЕЙС 4 -->
+        <!-- КЕЙС 5 -->
         <article class="card">
             <div class="card-header">
                 <span class="role-tag">Специалист по данным и автоматизации</span>
@@ -655,7 +711,7 @@
     	<span class="tech">SQLite</span>
     	<span class="tech">Проектирование логики</span>
 	</div>
-                <a href="https://github.com/DaniilTropin11/my-company-telegram-bot" target="_blank" rel="noopener" class="repo-link">GitHub: код прототипа →</a>
+                <a href="https://github.com/DaniilTropin11/my-company-telegram-bot" target="_blank" rel="noopener" class="repo-link">GitHub: открыть репозиторий →</a>
             </div>
         </article>
     </section>
